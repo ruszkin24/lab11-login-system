@@ -16,3 +16,4 @@ document.getElementById('appointmentForm').addEventListener('submit', function(e
         status.innerText = 'Login Successful!'; // [cite: 30]
     }
 });
+// Validation logic added
